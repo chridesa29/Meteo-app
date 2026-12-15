@@ -1,0 +1,12 @@
+# Dipendenze ed eventuali cartelle di build
+node_modules/
+dist/
+
+# Variabili d'ambiente
+.env
+.env.local
+
+# File di sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/

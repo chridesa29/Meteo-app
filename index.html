@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Meteo Multi-Città</title>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Meteo Live</h1>
+      <form id="meteo-form" class="search-form">
+        <input 
+          type="text" 
+          id="citta-input" 
+          placeholder="Es. Roma, Milano, Tokyo..." 
+          autocomplete="off" 
+          required
+        >
+        <button type="submit">Cerca</button>
+        <button 
+          type="button" 
+          id="aggiorna-btn" 
+          class="btn-secondary hidden" 
+          title="Svuota la cache e scarica i dati aggiornati"
+        >
+          ↻ Aggiorna
+        </button>
+      </form>
+      <p class="search-hint">Puoi cercare una città o più città separate da virgola.</p>
+    </header>
+
+    <section id="stato-messaggio" class="status-message hidden" aria-live="polite"></section>
+
+    <section id="meteo-grid" class="weather-grid hidden" aria-label="Risultati meteo"></section>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
